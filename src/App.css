@@ -1,0 +1,180 @@
+:root {
+  --sidebar-width: 280px;
+  --dark-navy: #0f172a;
+  --accent-blue: #4f46e5;
+  --indigo-bright: #6366f1;
+}
+
+/* --- Global & Sidebar Styling --- */
+* {
+  box-sizing: border-box;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: var(--dark-navy);
+  color: white;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 15px;
+}
+
+.profile-pic-frame {
+  width: 110px;
+  height: 110px;
+  border-radius: 20px;
+  background: #1e293b;
+  border: 2px solid var(--accent-blue);
+  overflow: hidden;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav-link-custom {
+  color: #94a3b8;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link-custom:hover, .nav-link-custom.active {
+  background: rgba(79, 70, 229, 0.15);
+  color: white;
+}
+
+.contact-mini-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* --- Main Content Layout --- */
+.portfolio-container {
+  margin-left: var(--sidebar-width);
+  padding: 50px;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+/* --- Reusable Components --- */
+.card-custom {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+}
+
+.bg-primary {
+  background-color: var(--accent-blue) !important;
+  color: white;
+}
+
+/* --- Skills & Certifications Styling --- */
+.skill-badge {
+  background-color: #f1f5f9;
+  color: #334155;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s ease;
+}
+
+.skill-badge:hover {
+  background-color: var(--accent-blue);
+  color: white;
+  border-color: var(--accent-blue);
+  transform: scale(1.05);
+}
+
+.badge-date {
+  background-color: #eef2ff;
+  color: var(--accent-blue);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.bg-opacity-10 {
+  background-color: rgba(79, 70, 229, 0.1) !important;
+}
+
+.border-primary-top {
+  border-top: 4px solid var(--accent-blue) !important;
+}
+
+/* --- Contact Card Information Fitting --- */
+.contact-info-text {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-all;
+  font-size: 0.95rem; 
+  line-height: 1.5;
+  display: block;
+  max-width: 100%;
+}
+
+.contact-info-text a {
+  color: white;
+  text-decoration: none;
+}
+
+.contact-info-text a:hover {
+  text-decoration: underline;
+}
+
+/* --- Buttons & Utilities --- */
+.btn-outline-primary {
+  color: var(--indigo-bright);
+  border-color: var(--indigo-bright);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.text-primary-light {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+  .sidebar { 
+    width: 100%; 
+    height: auto; 
+    position: relative; 
+  }
+  .portfolio-container { 
+    margin-left: 0; 
+    padding: 20px; 
+  }
+}
